@@ -37,3 +37,8 @@ app:
         hash-secret: ${VNPAY_HASH_SECRET}
         pay-url: "https://sandbox.vnpayment.vn/paymentv2/vpcpay.html"
         return-url: ${VNPAY_RETURN_URL}
+
+management:
+    health:
+        mail:
+            enabled: false
