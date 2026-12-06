@@ -1,3 +1,9 @@
+server:
+    tomcat:
+        threads:
+            max: 20
+            min-spare: 4
+
 spring:
     datasource:
         url: ${DB_URL}
